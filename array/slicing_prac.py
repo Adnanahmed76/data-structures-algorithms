@@ -13,3 +13,5 @@ for i in range(n):
     arr.append(int(x))
 for x in arr:
     print(x,end=" ")
+
+    
